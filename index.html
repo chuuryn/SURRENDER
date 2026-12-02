@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html id="top">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Surrender</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cossette+Titre:wght@400;700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<body>
+    <section id="verse1">
+        <img src="title.png" id="surrender">
+        <img src="book.png" id="title">
+        <div id="pillow-reveal">
+            <img src="pillows.png" id="pillows">
+            <canvas id="pillow-trail" aria-hidden="true"></canvas>
+        </div>
+        <div id="v1">Laying on your holy bed by the hallowed door,<br>
+            Feeling like an infidel not worthy of your floor</div>
+        <div id="v2">Tempted by your <span class="cossette-titre-regular">innocence</span>, beckoned to my fate</div>
+        <img src="pray.png" id="pray">
+        <div id="v3">I will face the consequence, I wouldn't hesitate.</div>
+    </section>
+
+
+    <section id="chorus1">
+        <div id="ch1">I'm a man of</div>
+        <div id="flesh-bone">flesh & bone</div>
+        <div id="hand-peel">
+            <img src="bone.png" id="bone">
+            <img src="flesh-thumb.png" id="flesh-thumb">
+            <img src="flesh-mid.png" id="flesh-mid">
+            <img src="flesh-index.png" id="flesh-index">
+            <img src="flesh-palm.png" id="flesh-palm">
+            <img src="thumb.png" id="thumb">
+            <img src="mid.png" id="mid">
+            <img src="index.png" id="index">
+            <img src="palm.png" id="palm">
+        </div>
+        <div id="ch2">Rapture rushing through my veins<br>
+            Passion flaming in my heart<br>
+            Heavenly <span class="cossette-titre-regular highlight">surrender</span> once again.
+        </div>
+    </section>
+
+    <section id="verse2">
+        <div id="v21">Shackled like an</div>
+        <div id="animal" class="highlight">animal</div>
+        <img src="furry.png" id="furry">
+        <div class="tense1">
+            <div id="v22">Chained to my</div>
+            <svg class="desires-arc" viewBox="0 0 900 800" width="900" height="800" role="img" aria-label="desires, desires">
+            <!--curve -->
+                <path id="desires-arc" d="M 10 20 C 60 330, 200 500, 480 590 C 575 620, 735 680, 870 730" fill="none" />
+                <!--text-->
+                <text class="desires-text">
+                    <textPath href="#desires-arc" startOffset="0"> DESIRES-DESIRES </textPath>
+                </text>
+            </svg>
+            <div id="desire-chain" class="highlight">DESIRES-DESIRES-DESIRES</div>
+            <div id="v23">Just another <span class="highlight">sacrifice</span> to<br><span class="highlight" id="love">LOVE'S</span> eternal pyres.</div>
+        </div>
+        <div id="chain"></div>
+        <div class="tense2 highlight">
+            <div id="tame">TAME ME</div>
+            <div id="v24">with your tenderness</div>
+            <div class="back-visual">
+                <img src="back.png" id="back">
+                <img src="back-red.png" id="back-red">
+            </div>
+            <div id="v25">and break my brittle</div>
+            <div class="heart-cross" role="img" aria-label="heart">
+                <p class="heart-cross__v" aria-hidden="true">
+                    heart<br>heart<br>heart<br><br><br>heart<br>
+                    heart<br>heart<br>heart<br>heart<br>heart<br>heart
+                </p>
+                <p class="heart-cross__h" aria-hidden="true">
+                    heartheartheartheart<br>heartheartheartheart
+                </p>
+            </div>
+            <div id="v26">Easily and elegantly tear my world apart.</div>
+        </div>
+    </section>
+
+
+    <section id="chorus2">
+        <div class="book-spread">
+            <img src="book.png" id="book">
+            <div id="ch21">
+                <span class="journal-line">I'm a man of flesh and bone</span>
+                <span class="journal-line">Rapture rushing through<br>my veins</span>
+                <span class="journal-line">Passion flaming in my heart</span>
+                <span class="journal-line">Heavenly surrender<br>once again</span>
+                <span class="journal-line">I'm a man of flesh and bone</span>
+                <span class="journal-line">Rapture rushing through<br>my veins</span>
+            </div>
+            <div id="ch22">
+                <span class="journal-line">Passion flaming in my heart</span>
+                <span class="journal-line">Heavenly surrender once...</span>
+            </div>
+            <a id="again" class="highlight" href="#top">again.</a>
+            <svg width="0" height="0" aria-hidden="true">
+                <filter id="poster-distortion" x="-0.005" y="-0.005" width="1.01" height="1.01">
+                    <feTurbulence type="fractalNoise" baseFrequency=".25" numOctaves="2" seed="12" result="rough"/>
+                    <feDisplacementMap in="SourceGraphic" in2="rough" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+                </filter>
+                <filter id="ink">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/>
+                    <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5"/>
+                </filter>
+            </svg>
+        </div>
+        <img src="pen.png" id="pen">
+    </section>
+    <div id="flip-overlay" aria-hidden="true">
+        <img id="flip-animation" data-src="flip.gif" alt="">
+    </div>
+    <script src="interact.js"></script>
+</body>
+</html>

@@ -1,0 +1,811 @@
+body {
+  background-color: #0e0305;
+  color: #ffffff;
+  font-family: "EB Garamond";
+  font-size: 32px;
+  font-style: normal;
+  line-height: 150%; /* 72px */
+  letter-spacing: -0.528px;
+  min-height: 1200px;
+  margin-bottom: 0;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  pointer-events: none;
+  background: url("elements/grit.svg") repeat;
+  background-size: 180px 180px;
+  opacity: 0.2;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 100%;
+}
+
+section {
+  overflow-x: clip;
+}
+
+section + section {
+  margin-top: 200px;
+}
+
+.tense1 {
+  font-size: 40px !important;
+}
+
+.tense2 {
+  font-size: 56px !important;
+}
+
+/*--------------VERSE1--------------*/
+#verse1 {
+  position: relative;
+  padding-bottom: 524px;
+}
+#surrender {
+  text-align: center;
+  position: absolute;
+  top: 250px;
+  width: 50%;
+  margin: 0 auto;
+  left: 21%;
+  z-index: 2;
+  mix-blend-mode: multiply;
+}
+
+#surrender.is-hidden-for-flip {
+  visibility: hidden;
+}
+
+#title {
+  text-align: center;
+  position: relative;
+  top: 100px;
+  width: 50%;
+  margin: 0 auto;
+}
+
+#pillow-reveal {
+  width: 40%;
+  position: relative;
+  top: 500px;
+  margin-left: 150px;
+  margin-right: auto;
+}
+
+#pillows {
+  width: 100%;
+  margin: 0;
+}
+
+#pillow-trail {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+#pray {
+  width: 30%;
+  position: relative;
+  top: 570px;
+  margin-right: 150px;
+  margin-left: auto;
+  animation: pray-sway 4.5s ease-in-out infinite alternate;
+  cursor: pointer;
+  transform-origin: right top;
+}
+
+#pray:hover {
+  animation-play-state: paused;
+}
+
+@keyframes pray-sway {
+  0% {
+    transform: translate(-14px, 0px) rotate(3deg);
+  }
+  100% {
+    transform: translate(14px, 0px) rotate(0deg);
+  }
+}
+
+#v1 {
+  /*Laying on your holy bed*/
+  text-align: right;
+  position: relative;
+  width: 50%;
+  top: -100px;
+  margin-right: 150px;
+  margin-left: auto;
+}
+
+#v2 {
+  /*Tempted by your innocence*/
+  text-align: left;
+  position: relative;
+  top: 800px;
+  margin-left: 150px;
+  margin-right: auto;
+}
+
+#v3 {
+  /*I will face the consequence*/
+  text-align: left;
+  position: relative;
+  top: 100px;
+  margin-left: 150px;
+  margin-right: auto;
+}
+
+/*--------------CHORUS1--------------*/
+#chorus1 {
+  position: relative;
+  top: auto;
+  padding-bottom: 352px;
+}
+
+#hand-peel {
+  position: absolute;
+  width: 30%;
+  left: 50%;
+  transform: translateX(-50%)
+    translateY(calc(-470px + var(--hand-peel-sway, 0px)));
+}
+
+#bone {
+  width: 100%;
+}
+
+#flesh-thumb {
+  margin: 0 auto;
+  position: absolute;
+  width: 115px;
+  left: 0;
+  transform: translateY(-630px);
+}
+
+#flesh-mid {
+  margin: 0 auto;
+  position: absolute;
+  width: 118px;
+  left: 0;
+  top: 0;
+  transform: translateX(140px) translateY(20px);
+}
+
+#flesh-index {
+  margin: 0 auto;
+  position: absolute;
+  width: 115px;
+  right: 0;
+  top: 0;
+  transform: translateX(-88px);
+}
+
+#flesh-palm {
+  margin: 0 auto;
+  position: absolute;
+  width: 200px;
+  right: 0;
+  top: 0;
+  transform: translateX(-88px) translateY(220px);
+}
+
+#thumb {
+  margin: 0 auto;
+  position: absolute;
+  width: 115px;
+  left: 0;
+  transform: translateY(-630px);
+}
+
+#mid {
+  margin: 0 auto;
+  position: absolute;
+  width: 118px;
+  left: 0;
+  top: 0;
+  transform: translateX(140px) translateY(20px);
+}
+
+#index {
+  margin: 0 auto;
+  position: absolute;
+  width: 115px;
+  right: 0;
+  top: 0;
+  transform: translateX(-88px);
+}
+
+#palm {
+  margin: 0 auto;
+  position: absolute;
+  width: 200px;
+  right: 0;
+  top: 0;
+  transform: translateX(-88px) translateY(223px);
+}
+
+#flesh-thumb,
+#flesh-mid,
+#flesh-index,
+#flesh-palm,
+#thumb,
+#mid,
+#index,
+#palm,
+#pen {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+#ch1 {
+  /*I'm a man of*/
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+}
+
+#flesh-bone {
+  /*flesh and bone*/
+  font-family: "Cossette Titre";
+  font-size: 400px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -3.85px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#ch2 {
+  /*Rapture rushing*/
+  text-align: center;
+  position: relative;
+  top: 350px;
+}
+
+/*--------------VERSE2--------------*/
+#verse2 {
+  position: relative;
+  top: auto;
+  display: flow-root;
+  overflow-y: clip;
+  padding-bottom: 8px;
+}
+
+#verse2 > .tense2 {
+  margin-bottom: -1200px;
+  isolation: isolate;
+}
+
+#furry {
+  width: 80%;
+  animation: furry 4.5s ease-in-out infinite alternate;
+  transform-origin: left bottom;
+  transition: translate 180ms ease-in;
+}
+
+@keyframes furry {
+  0% {
+    transform: translate(-14px, 0px) rotate(1deg);
+  }
+  100% {
+    transform: translate(14px, 0px) rotate(0deg);
+  }
+}
+#furry:active {
+  translate: 0px 25px;
+}
+
+#chain {
+  background-color: #a30f2a;
+  width: 16px;
+  height: 1200px;
+  position: relative;
+  top: 50px;
+  left: 1000px;
+  transform: scaleY(var(--chain-scale, 1));
+  transform-origin: top;
+  z-index: 1;
+}
+.back-visual {
+  position: relative;
+  width: 80%;
+  margin-right: auto;
+  margin-left: auto;
+  top: -190px;
+  left: 70px;
+  z-index: -1;
+}
+#back,
+#back-red {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+#back {
+  position: relative;
+}
+.back-visual:hover {
+  animation: back-jitter 100ms infinite;
+}
+
+#back-red {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1s ease-out;
+}
+
+.back-visual:hover #back-red {
+  opacity: 1;
+  transition: opacity 3s ease-in;
+}
+
+@keyframes back-jitter {
+  0% {
+    translate: 0px 0px;
+  }
+  25% {
+    translate: 1px -1px;
+  }
+  50% {
+    translate: -1px 1px;
+  }
+  75% {
+    translate: 1px 1px;
+  }
+  100% {
+    translate: -1px -1px;
+  }
+}
+
+#v21 {
+  /*Shackled like an*/
+  text-align: left;
+  position: relative;
+  margin-left: 150px;
+  margin-right: auto;
+  left: 70px;
+  top: 50px;
+  z-index: 2;
+}
+
+#animal {
+  font-family: "Cossette Titre";
+  font-size: 90px;
+  position: relative;
+  margin-left: 430px;
+  margin-right: auto;
+  top: 10px;
+  z-index: 3;
+}
+
+#v22 {
+  /*chained to my*/
+  text-align: left;
+  position: absolute;
+  margin-left: 150px;
+  margin-right: auto;
+  top: 270px;
+  left: 530px;
+}
+
+.desires-arc {
+  /*desires*/
+  position: absolute;
+  right: 130px;
+  top: 320px;
+  overflow: visible;
+  pointer-events: none;
+  transition: top 180ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  animation: desire 4.5s ease-in-out infinite alternate;
+}
+
+#furry:active ~ .tense1 .desires-arc {
+  top: 334px;
+}
+.desires-text {
+  font-family: "Cossette Titre";
+  z-index: 1;
+  font-size: 140px;
+  fill: #a30f2a;
+  transform: rotate(8deg);
+}
+#desire-chain {
+  font-family: "Cossette Titre";
+  font-size: 140px;
+  position: relative;
+  top: -170px;
+  left: 80px;
+  transform: rotate(90deg);
+  pointer-events: none;
+  transition: top 180ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes desire {
+  0% {
+    transform: translate(-5px, 0px) rotate(1deg);
+  }
+  100% {
+    transform: translate(5px, 0px) rotate(0deg);
+  }
+}
+#furry:active ~ .tense1 #desire-chain {
+  top: -156px;
+}
+
+#v23 {
+  /*Just another sacrifice*/
+  text-align: center;
+  position: relative;
+  top: 190px;
+  right: 130px;
+  z-index: 1;
+}
+#love {
+  font-size: 58px;
+}
+
+#tame {
+  /*tame me*/
+  font-size: 360px;
+  position: relative;
+  margin-left: 150px;
+  margin-right: auto;
+  top: -300px;
+  left: 100px;
+}
+
+#v24 {
+  /*with your tenderness*/
+  position: relative;
+  margin-left: 150px;
+  margin-right: auto;
+  left: 150px;
+  top: -150px;
+}
+
+#v25 {
+  /*and break my brittle*/
+  width: 119px;
+  position: relative;
+  text-align: center;
+  left: 945px;
+  top: -1850px;
+  line-height: 120%;
+  mix-blend-mode: multiply;
+}
+
+.heart-cross {
+  /*heart*/
+  position: relative;
+  width: max-content;
+  margin: 0 auto;
+  top: -1850px;
+  left: -200px;
+  font-size: 56px;
+  line-height: 85%;
+  letter-spacing: -0.065em;
+  white-space: nowrap;
+  text-shadow: 2px 0 #0e0305, -2px 0 #0e0305, 0 2px #0e0305, 0 -2px #0e0305,
+    1px 1px #0e0305, -1px -1px #0e0305, 1px -1px #0e0305, -1px 1px #0e0305;
+  transform-origin: center;
+  transition: transform 600ms ease;
+  pointer-events: none;
+}
+
+.heart-cross:hover {
+  transform: rotate(180deg);
+}
+
+.heart-cross p {
+  margin: 0;
+  position: relative;
+  width: max-content;
+  pointer-events: auto;
+}
+.heart-cross__v {
+  left: 50%;
+  top: 0;
+  translate: -50% 0;
+  text-align: center;
+}
+.heart-cross__h {
+  left: 50%;
+  top: -424px;
+  translate: -50% 0;
+  text-align: center;
+  transform: scaleY(-1) scaleX(-1);
+}
+
+#v26 {
+  /*Easily and elegantly tear my world apart.*/
+  position: relative;
+  width: 430px;
+  margin-left: 150px;
+  margin-right: auto;
+  top: -1200px;
+  left: 100px;
+}
+
+/*--------------CHORUS2--------------*/
+#chorus2 {
+  position: relative;
+  top: auto;
+  display: flow-root;
+  overflow-y: clip;
+  padding-bottom: max(
+    0px,
+    calc(100vh - 39.2886vw - 98px - max(0px, calc(11.8vw - 196px)))
+  );
+}
+
+.book-spread {
+  position: relative;
+  width: 50%;
+  margin: 0 auto;
+}
+
+#book {
+  width: 100%;
+  position: relative;
+}
+
+#pen {
+  width: 25%;
+  position: relative;
+  top: -240px;
+  left: -350px;
+  margin-bottom: calc(-45px - 3.5vw);
+  transform: rotate(-135deg);
+}
+
+#ch21 {
+  /*written in the book*/
+  color: #0e0305;
+  position: absolute;
+  top: 20%;
+  left: 11%;
+  width: 38%;
+  font-size: clamp(12px, 1.55vw, 28px);
+  line-height: 1.3;
+  transform-origin: top left;
+  transform: rotate(1.2deg) skewY(-0.6deg);
+  mix-blend-mode: multiply;
+  opacity: 0.88;
+  filter: url(#ink);
+}
+
+#ch22 {
+  /*Passion flaming in my heart*/
+  color: #0e0305;
+  position: absolute;
+  bottom: 30%;
+  right: 8%;
+  width: 38%;
+  font-size: clamp(12px, 1.55vw, 28px);
+  line-height: 1.3;
+  transform-origin: top right;
+  transform: rotate(1.2deg) skewY(0.6deg);
+  mix-blend-mode: multiply;
+  opacity: 0.88;
+  filter: url(#ink);
+}
+
+.journal-line {
+  display: block;
+}
+
+#ch21 .journal-line:nth-child(1) {
+  font-weight: 400;
+  transform: translateX(-1%) rotate(-0.35deg);
+}
+
+#ch21 .journal-line:nth-child(2) {
+  margin-top: 0.12em;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  transform: translateX(4%) rotate(0.35deg);
+}
+
+#ch21 .journal-line:nth-child(3) {
+  margin-top: 0.06em;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  transform: translateX(-2%) rotate(-0.2deg);
+}
+
+#ch21 .journal-line:nth-child(4) {
+  margin-top: 0.15em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transform: translateX(5%) rotate(0.45deg);
+}
+
+#ch21 .journal-line:nth-child(5) {
+  margin-top: 0.08em;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  transform: translateX(-3%) rotate(-0.4deg);
+}
+
+#ch21 .journal-line:nth-child(6) {
+  margin-top: 0.12em;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  transform: translateX(5%) rotate(0.3deg);
+}
+
+#ch22 .journal-line:nth-child(1) {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transform: translateX(-3%) rotate(-0.45deg);
+}
+
+#ch22 .journal-line:nth-child(2) {
+  margin-top: 0.15em;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  transform: translateX(5%) rotate(0.35deg);
+}
+
+#again {
+  color: #a30f2a;
+  position: absolute;
+  bottom: 15%;
+  right: -21%;
+  width: 38%;
+  font-size: clamp(12px, 1.55vw, 28px);
+  line-height: 1.3;
+  transform-origin: top right;
+  transform: rotate(1.2deg) skewY(0.6deg);
+  mix-blend-mode: multiply;
+  opacity: 0.88;
+  filter: url(#ink);
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+#v1,
+#v2,
+#v3,
+#ch1,
+#flesh-bone,
+#ch2,
+#v21,
+#animal,
+#v22,
+.desires-text,
+#desire-chain,
+#v23,
+#tame,
+#v24,
+#v25,
+.heart-cross__v,
+.heart-cross__h,
+#v26,
+#ch21,
+#ch22,
+#again {
+  filter: url(#poster-distortion);
+}
+
+#ch21,
+#ch22,
+#again {
+  filter: url(#ink) url(#poster-distortion);
+}
+
+#flip-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483645;
+  background-color: #000000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 250ms ease, visibility 0s linear 250ms;
+}
+
+#flip-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: url("elements/grit.svg") repeat;
+  background-size: 180px 180px;
+  opacity: 0.2;
+}
+
+#flip-animation {
+  position: absolute;
+  z-index: 0;
+  top: calc(112.382px - 14.136vw);
+  left: calc(2.3125vw + 7.286px);
+  width: calc(95.567vw - 29.626px);
+  height: auto;
+  margin: 0;
+}
+
+#flip-overlay.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+/*--------------FONTS--------------*/
+/*<weight>: Use a value from 100 to 900
+<uniquifier>: Use a unique and descriptive class name*/
+
+.eb-garamond-regular > {
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cossette-titre-regular {
+  font-family: "Cossette Titre", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cossette-titre-bold {
+  font-family: "Cossette Titre", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.highlight {
+  color: #a30f2a;
+  font-family: "Cossette Titre", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@media (max-width: 767px) {
+  #verse1 {
+    padding-bottom: 476px;
+  }
+
+  #chorus2 {
+    padding-top: max(0px, calc(204px - 31.25vw));
+  }
+}
+
+@media (max-width: 599px) {
+  #verse1 {
+    padding-bottom: 428px;
+  }
+}
+
+@media (max-width: 359px) {
+  #verse1 {
+    padding-bottom: 332px;
+  }
+}
+
+@media (min-width: 2001px) {
+  #chorus1 {
+    padding-bottom: 472px;
+  }
+}
+
+@media (min-width: 1601px) {
+  #pen {
+    margin-bottom: min(0px, calc(8.16vw - 236px));
+  }
+}
